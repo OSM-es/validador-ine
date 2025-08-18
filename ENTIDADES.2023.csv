@@ -123880,8 +123880,8 @@ CODIGOINE;NOMBRE;COD_PROV;PROVINCIA;TIPO;POBLACION;INEMUNI;HOJA_MTN25;LONGITUD_E
 36023032401;Sete Camiños;36;Pontevedra;Otras entidades;171;36023;0298-4;-8,86761239;41,90929965;Investigación;98;Investigación;FALSO;FALSO
 36023032500;A Silveira;36;Pontevedra;Entidad singular;24;36023;0298-4;-8,861107149;41,91542412;Investigación;75;Investigación;FALSO;FALSO
 36023032599;A Silveira;36;Pontevedra;Diseminado;24;36023;0298-4;-8,861107149;41,91542412;Investigación;75;Investigación;FALSO;FALSO
-36023032600;Lagartos;36;Pontevedra;Entidad singular;1;36023;No disponible;0;0;No disponible;0;No disponible;FALSO;FALSO
-36023032699;Lagartos;36;Pontevedra;Diseminado;1;36023;No disponible;0;0;No disponible;0;No disponible;FALSO;FALSO
+36023032600;Lagartos;36;Pontevedra;Entidad singular;1;36023;No disponible;0;0;No disponible;0;No disponible;FALSO;VERDADERO
+36023032699;Lagartos;36;Pontevedra;Diseminado;1;36023;No disponible;0;0;No disponible;0;No disponible;FALSO;VERDADERO
 36024000000;Lalín;36;Pontevedra;Municipio;20282;36024;0154-1;-8,113727986;42,66243867;GPS. PNRGM;536;GPS. PNRGM;FALSO;FALSO
 36024010000;Albarellos (Santa María);36;Pontevedra;Entidad colectiva;43;36024;0154-1;-8,04619754;42,64823783;Mapa;679;MDT;FALSO;FALSO
 36024010100;Albarellos;36;Pontevedra;Entidad singular;38;36024;0154-1;-8,046203628;42,64831548;No disponible;679;MDT;FALSO;FALSO
