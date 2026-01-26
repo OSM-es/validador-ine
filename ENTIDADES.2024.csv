@@ -154541,3 +154541,200 @@ CODIGOINE;NOMBRE;COD_PROV;PROVINCIA;TIPO;POBLACION;INEMUNI;HOJA_MTN25;LONGITUD_E
 52001000000;Melilla;52;Melilla;Municipio;85985;52001;1111-3;-2,937088836;35,29220967;Investigación;2;Investigación;FALSO;FALSO
 52001000300;Melilla;52;Melilla;Entidad singular;85985;52001;1111-3;-2,937088836;35,29220967;Investigación;2;Investigación;FALSO;FALSO
 52001000301;Melilla;52;Melilla;Capital de municipio;85985;52001;1111-3;-2,937088836;35,29220967;Investigación;2;Investigación;FALSO;FALSO
+05226000599;Santa María de los Caballeros;05;;Diseminado;2;05226;;;;;;;FALSO;FALSO
+09072000199;Carcedo de Burgos;09;;Diseminado;3;09072;;;;;;;FALSO;FALSO
+14029001199;Ojuelos Bajos;14;;Diseminado;5;14029;;;;;;;FALSO;FALSO
+15032015600;O Mascoto ;15;;Entidad singular;6;15032;;;;;;;FALSO;FALSO
+15032015699;O Mascoto ;15;;Diseminado;6;15032;;;;;;;FALSO;FALSO
+15032015700;Modillós;15;;Entidad singular;8;15032;;;;;;;FALSO;FALSO
+15032015799;Modillós;15;;Diseminado;8;15032;;;;;;;FALSO;FALSO
+15032015800;O Río ;15;;Entidad singular;13;15032;;;;;;;FALSO;FALSO
+15032015899;O Río ;15;;Diseminado;13;15032;;;;;;;FALSO;FALSO
+15032025300;A Braña ;15;;Entidad singular;4;15032;;;;;;;FALSO;FALSO
+15032025399;A Braña ;15;;Diseminado;4;15032;;;;;;;FALSO;FALSO
+15032025400;O Campo ;15;;Entidad singular;4;15032;;;;;;;FALSO;FALSO
+15032025499;O Campo ;15;;Diseminado;4;15032;;;;;;;FALSO;FALSO
+15032025500;Outeiro de Abaixo;15;;Entidad singular;2;15032;;;;;;;FALSO;FALSO
+15032025599;Outeiro de Abaixo;15;;Diseminado;2;15032;;;;;;;FALSO;FALSO
+15032025600;As Regas ;15;;Entidad singular;7;15032;;;;;;;FALSO;FALSO
+15032025699;As Regas ;15;;Diseminado;7;15032;;;;;;;FALSO;FALSO
+15032025700;A Zafrela ;15;;Entidad singular;3;15032;;;;;;;FALSO;FALSO
+15032025799;A Zafrela ;15;;Diseminado;3;15032;;;;;;;FALSO;FALSO
+15032033200;Filgueira;15;;Entidad singular;1;15032;;;;;;;FALSO;FALSO
+15032033299;Filgueira;15;;Diseminado;1;15032;;;;;;;FALSO;FALSO
+15032040700;A Carballeira ;15;;Entidad singular;7;15032;;;;;;;FALSO;FALSO
+15032040799;A Carballeira ;15;;Diseminado;7;15032;;;;;;;FALSO;FALSO
+15032040800;O Ensanche ;15;;Entidad singular;12;15032;;;;;;;FALSO;FALSO
+15032040801;O Ensanche ;15;;Otras entidades;12;15032;;;;;;;FALSO;FALSO
+15032040900;A Raia Nova ;15;;Entidad singular;43;15032;;;;;;;FALSO;FALSO
+15032040901;A Raia Nova ;15;;Otras entidades;43;15032;;;;;;;FALSO;FALSO
+15041050800;As Orxeiras ;15;;Entidad singular;3;15041;;;;;;;FALSO;FALSO
+15041050899;As Orxeiras ;15;;Diseminado;3;15041;;;;;;;FALSO;FALSO
+15041051200;A Rocha ;15;;Entidad singular;0;15041;;;;;;;FALSO;FALSO
+15041051299;A Rocha ;15;;Diseminado;0;15041;;;;;;;FALSO;FALSO
+15041051900;O Campo ;15;;Entidad singular;0;15041;;;;;;;FALSO;FALSO
+15041051999;O Campo ;15;;Diseminado;0;15041;;;;;;;FALSO;FALSO
+15041052000;As Camposas ;15;;Entidad singular;2;15041;;;;;;;FALSO;FALSO
+15041052099;As Camposas ;15;;Diseminado;2;15041;;;;;;;FALSO;FALSO
+15041052100;O Carballo ;15;;Entidad singular;5;15041;;;;;;;FALSO;FALSO
+15041052199;O Carballo ;15;;Diseminado;5;15041;;;;;;;FALSO;FALSO
+15041052200;A Gouxa ;15;;Entidad singular;5;15041;;;;;;;FALSO;FALSO
+15041052299;A Gouxa ;15;;Diseminado;5;15041;;;;;;;FALSO;FALSO
+15041052300;O Regueiro ;15;;Entidad singular;7;15041;;;;;;;FALSO;FALSO
+15041052399;O Regueiro ;15;;Diseminado;7;15041;;;;;;;FALSO;FALSO
+15041052400;A Revolta ;15;;Entidad singular;5;15041;;;;;;;FALSO;FALSO
+15041052499;A Revolta ;15;;Diseminado;5;15041;;;;;;;FALSO;FALSO
+15041052500;San Bernabé;15;;Entidad singular;0;15041;;;;;;;FALSO;FALSO
+15041052599;San Bernabé;15;;Diseminado;0;15041;;;;;;;FALSO;FALSO
+15041110400;A Xesteira ;15;;Entidad singular;1;15041;;;;;;;FALSO;FALSO
+15041110499;A Xesteira ;15;;Diseminado;1;15041;;;;;;;FALSO;FALSO
+15041110700;O Melio ;15;;Entidad singular;5;15041;;;;;;;FALSO;FALSO
+15041110799;O Melio ;15;;Diseminado;5;15041;;;;;;;FALSO;FALSO
+15041111000;Vente;15;;Entidad singular;0;15041;;;;;;;FALSO;FALSO
+15041111099;Vente;15;;Diseminado;0;15041;;;;;;;FALSO;FALSO
+15041111200;Vilanova;15;;Entidad singular;2;15041;;;;;;;FALSO;FALSO
+15041111299;Vilanova;15;;Diseminado;2;15041;;;;;;;FALSO;FALSO
+15041111500;O Fieital ;15;;Entidad singular;0;15041;;;;;;;FALSO;FALSO
+15041111599;O Fieital ;15;;Diseminado;0;15041;;;;;;;FALSO;FALSO
+15044024400;Lombo do Medio;15;;Entidad singular;2;15044;;;;;;;FALSO;FALSO
+15044024499;Lombo do Medio;15;;Diseminado;2;15044;;;;;;;FALSO;FALSO
+15901010200;Cariño de Arriba;15;;Entidad singular;55;15901;;;;;;;FALSO;FALSO
+15901010201;Cariño de Arriba;15;;Otras entidades;55;15901;;;;;;;FALSO;FALSO
+15901010300;San Xiao;15;;Entidad singular;1;15901;;;;;;;FALSO;FALSO
+15901010399;San Xiao;15;;Diseminado;1;15901;;;;;;;FALSO;FALSO
+15901010400;A Vacariza ;15;;Entidad singular;1;15901;;;;;;;FALSO;FALSO
+15901010499;A Vacariza ;15;;Diseminado;1;15901;;;;;;;FALSO;FALSO
+15901020599;Esteiro de Arriba;15;;Diseminado;11;15901;;;;;;;FALSO;FALSO
+15901031599;O Seixo ;15;;Diseminado;10;15901;;;;;;;FALSO;FALSO
+15901050301;A Cruz do Meixón ;15;;Otras entidades;23;15901;;;;;;;FALSO;FALSO
+15901051201;O Souto Chao ;15;;Otras entidades;10;15901;;;;;;;FALSO;FALSO
+16068000199;Castillejo de Iniesta;16;;Diseminado;0;16068;;;;;;;FALSO;FALSO
+16126000400;Cañavedija;16;;Entidad singular;16;16126;;;;;;;FALSO;FALSO
+16126000401;Cañavedija;16;;Otras entidades;0;16126;;;;;;;FALSO;FALSO
+16126000499;Cañavedija;16;;Diseminado;16;16126;;;;;;;FALSO;FALSO
+17049000199;Celrà;17;;Diseminado;2;17049;;;;;;;FALSO;FALSO
+18901000400;Puerto Jubiley;18;;Entidad singular;3;18901;;;;;;;FALSO;FALSO
+18901000499;Puerto Jubiley;18;;Diseminado;3;18901;;;;;;;FALSO;FALSO
+20030000500;Gorosta;20;;Entidad singular;62;20030;;;;;;;FALSO;FALSO
+20030000599;Gorosta;20;;Diseminado;62;20030;;;;;;;FALSO;FALSO
+20030000600;Mandiola;20;;Entidad singular;98;20030;;;;;;;FALSO;FALSO
+20030000699;Mandiola;20;;Diseminado;98;20030;;;;;;;FALSO;FALSO
+20030000700;Otaola-Kiñarra;20;;Entidad singular;71;20030;;;;;;;FALSO;FALSO
+20030000799;Otaola-Kiñarra;20;;Diseminado;71;20030;;;;;;;FALSO;FALSO
+20039000600;Akerregi auzoa;20;;Entidad singular;46;20039;;;;;;;FALSO;FALSO
+20039000699;Akerregi auzoa;20;;Diseminado;46;20039;;;;;;;FALSO;FALSO
+20903000200;Mendiaundi;20;;Entidad singular;80;20903;;;;;;;FALSO;FALSO
+20903000299;Mendiaundi;20;;Diseminado;80;20903;;;;;;;FALSO;FALSO
+20903000300;Oialume;20;;Entidad singular;68;20903;;;;;;;FALSO;FALSO
+20903000301;Oialume;20;;Otras entidades;54;20903;;;;;;;FALSO;FALSO
+20903000399;Oialume;20;;Diseminado;14;20903;;;;;;;FALSO;FALSO
+20903000400;Perurena;20;;Entidad singular;70;20903;;;;;;;FALSO;FALSO
+20903000401;Perurena;20;;Otras entidades;28;20903;;;;;;;FALSO;FALSO
+20903000499;Perurena;20;;Diseminado;42;20903;;;;;;;FALSO;FALSO
+20903000500;Santiagomendi;20;;Entidad singular;410;20903;;;;;;;FALSO;FALSO
+20903000501;Santiagomendi;20;;Otras entidades;74;20903;;;;;;;FALSO;FALSO
+20903000599;Santiagomendi;20;;Diseminado;336;20903;;;;;;;FALSO;FALSO
+20903000600;Txoritokieta;20;;Entidad singular;56;20903;;;;;;;FALSO;FALSO
+20903000699;Txoritokieta;20;;Diseminado;56;20903;;;;;;;FALSO;FALSO
+21004000799;La Canaleja ;21;;Diseminado;0;21004;;;;;;;FALSO;FALSO
+21021000500;Consolación;21;;Entidad singular;180;21021;;;;;;;FALSO;FALSO
+21021000501;Consolación;21;;Otras entidades;180;21021;;;;;;;FALSO;FALSO
+21021000600;La Galera ;21;;Entidad singular;83;21021;;;;;;;FALSO;FALSO
+21021000601;La Galera ;21;;Otras entidades;83;21021;;;;;;;FALSO;FALSO
+21021000700;Marina de El Rompido;21;;Entidad singular;39;21021;;;;;;;FALSO;FALSO
+21021000701;Marina de El Rompido;21;;Otras entidades;39;21021;;;;;;;FALSO;FALSO
+21021000800;Las Veguillas ;21;;Entidad singular;257;21021;;;;;;;FALSO;FALSO
+21021000801;Las Veguillas ;21;;Otras entidades;257;21021;;;;;;;FALSO;FALSO
+21021000900;Las Villas de El Rompido ;21;;Entidad singular;78;21021;;;;;;;FALSO;FALSO
+21021000901;Las Villas de El Rompido ;21;;Otras entidades;78;21021;;;;;;;FALSO;FALSO
+22023000300;Monte Frula;22;;Entidad singular;4;22023;;;;;;;FALSO;FALSO
+22023000301;Monte Frula;22;;Otras entidades;4;22023;;;;;;;FALSO;FALSO
+22163000102;Urbanización Parque de Guara;22;;Otras entidades;278;22163;;;;;;;FALSO;FALSO
+22199001699;Castillo de Lerés;22;;Diseminado;2;22199;;;;;;;FALSO;FALSO
+22244000800;Poziello;22;;Entidad singular;0;22244;;;;;;;FALSO;FALSO
+22244000899;Poziello;22;;Diseminado;0;22244;;;;;;;FALSO;FALSO
+22907001399;Latorrecilla;22;;Diseminado;1;22907;;;;;;;FALSO;FALSO
+24003000399;La Nora del Río ;24;;Diseminado;1;24003;;;;;;;FALSO;FALSO
+24083000499;Igüeña;24;;Diseminado;0;24083;;;;;;;FALSO;FALSO
+24175000899;Santa Olaja de Porma;24;;Diseminado;0;24175;;;;;;;FALSO;FALSO
+24205000199;Celadilla del Páramo;24;;Diseminado;4;24205;;;;;;;FALSO;FALSO
+25003000499;Mafet;25;;Diseminado;0;25003;;;;;;;FALSO;FALSO
+25003000599;Montclar;25;;Diseminado;0;25003;;;;;;;FALSO;FALSO
+31040000400;Amalain / Amaláin;31;;Entidad singular;0;31040;;;;;;;FALSO;FALSO
+31040000499;Amalain / Amaláin;31;;Diseminado;0;31040;;;;;;;FALSO;FALSO
+31040000500;Eguarats;31;;Entidad singular;33;31040;;;;;;;FALSO;FALSO
+31040000501;Eguarats;31;;Otras entidades;33;31040;;;;;;;FALSO;FALSO
+31098002699;Zabaldika;31;;Diseminado;0;31098;;;;;;;FALSO;FALSO
+31209000900;Berroya / Berroia;31;;Entidad singular;4;31209;;;;;;;FALSO;FALSO
+31209000901;Berroya / Berroia;31;;Otras entidades;4;31209;;;;;;;FALSO;FALSO
+31209001000;Murillo-Berroya / Murillo-Berroia;31;;Entidad singular;5;31209;;;;;;;FALSO;FALSO
+31209001001;Murillo-Berroya / Murillo-Berroia;31;;Otras entidades;5;31209;;;;;;;FALSO;FALSO
+32014061000;Os Muíños ;32;;Entidad singular;1;32014;;;;;;;FALSO;FALSO
+32014061099;Os Muíños ;32;;Diseminado;1;32014;;;;;;;FALSO;FALSO
+32020020199;A Armada ;32;;Diseminado;0;32020;;;;;;;FALSO;FALSO
+32020020499;Cartelle;32;;Diseminado;11;32020;;;;;;;FALSO;FALSO
+32020020899;Reigoso;32;;Diseminado;3;32020;;;;;;;FALSO;FALSO
+32020020999;San Martiño;32;;Diseminado;3;32020;;;;;;;FALSO;FALSO
+32020050200;Muntián;32;;Entidad singular;32;32020;;;;;;;FALSO;FALSO
+32020050201;Muntián;32;;Otras entidades;32;32020;;;;;;;FALSO;FALSO
+32020050300;A Ulfe ;32;;Entidad singular;139;32020;;;;;;;FALSO;FALSO
+32020050301;A Ulfe ;32;;Otras entidades;139;32020;;;;;;;FALSO;FALSO
+32020050400;O Vieiro ;32;;Entidad singular;24;32020;;;;;;;FALSO;FALSO
+32020050401;O Vieiro ;32;;Otras entidades;24;32020;;;;;;;FALSO;FALSO
+32020060199;O Carregal ;32;;Diseminado;6;32020;;;;;;;FALSO;FALSO
+32020060299;Gueral de Arriba;32;;Diseminado;3;32020;;;;;;;FALSO;FALSO
+32020060399;Nogueiró;32;;Diseminado;2;32020;;;;;;;FALSO;FALSO
+32020060499;Outomuro;32;;Diseminado;4;32020;;;;;;;FALSO;FALSO
+32020060599;Santa Cateliña;32;;Diseminado;0;32020;;;;;;;FALSO;FALSO
+33041060600;Las Cañosas ;33;;Entidad singular;23;33041;;;;;;;FALSO;FALSO
+33041060601;Las Cañosas ;33;;Otras entidades;23;33041;;;;;;;FALSO;FALSO
+33041080200;Bárzana;33;;Entidad singular;34;33041;;;;;;;FALSO;FALSO
+33041080201;Bárzana;33;;Otras entidades;34;33041;;;;;;;FALSO;FALSO
+33041080300;Cabrafigal;33;;Entidad singular;67;33041;;;;;;;FALSO;FALSO
+33041080301;Cabrafigal;33;;Otras entidades;67;33041;;;;;;;FALSO;FALSO
+33041080400;La Peña ;33;;Entidad singular;22;33041;;;;;;;FALSO;FALSO
+33041080401;La Peña ;33;;Otras entidades;22;33041;;;;;;;FALSO;FALSO
+33041080600;Villainclán;33;;Entidad singular;107;33041;;;;;;;FALSO;FALSO
+33041080601;Villainclán;33;;Otras entidades;107;33041;;;;;;;FALSO;FALSO
+33041080800;El Villar ;33;;Entidad singular;36;33041;;;;;;;FALSO;FALSO
+33041080801;El Villar ;33;;Otras entidades;36;33041;;;;;;;FALSO;FALSO
+33041080900;Barbeitín;33;;Entidad singular;13;33041;;;;;;;FALSO;FALSO
+33041080901;Barbeitín;33;;Otras entidades;13;33041;;;;;;;FALSO;FALSO
+33041081000;Calvario;33;;Entidad singular;22;33041;;;;;;;FALSO;FALSO
+33041081001;Calvario;33;;Otras entidades;22;33041;;;;;;;FALSO;FALSO
+33041081200;El Cueto ;33;;Entidad singular;40;33041;;;;;;;FALSO;FALSO
+33041081201;El Cueto ;33;;Otras entidades;40;33041;;;;;;;FALSO;FALSO
+33041081300;La Laguna ;33;;Entidad singular;11;33041;;;;;;;FALSO;FALSO
+33041081399;La Laguna ;33;;Diseminado;11;33041;;;;;;;FALSO;FALSO
+33041081400;La Llamiella ;33;;Entidad singular;41;33041;;;;;;;FALSO;FALSO
+33041081401;La Llamiella ;33;;Otras entidades;41;33041;;;;;;;FALSO;FALSO
+33041081500;La Pedrosa ;33;;Entidad singular;21;33041;;;;;;;FALSO;FALSO
+33041081501;La Pedrosa ;33;;Otras entidades;21;33041;;;;;;;FALSO;FALSO
+33041081600;Villaiz;33;;Entidad singular;15;33041;;;;;;;FALSO;FALSO
+33041081699;Villaiz;33;;Diseminado;15;33041;;;;;;;FALSO;FALSO
+34027000199;Barruelo de Santullán;34;;Diseminado;0;34027;;;;;;;FALSO;FALSO
+34102000199;Mazariegos;34;;Diseminado;1;34102;;;;;;;FALSO;FALSO
+35017001699;Parcelas Las;35;;Diseminado;0;35017;;;;;;;FALSO;FALSO
+35017001799;Puertito de los Molinos;35;;Diseminado;0;35017;;;;;;;FALSO;FALSO
+36017291000;Vista Alegre;36;;Entidad singular;8;36017;;;;;;;FALSO;FALSO
+36017291099;Vista Alegre;36;;Diseminado;8;36017;;;;;;;FALSO;FALSO
+36023032600;Lagartos;36;;Entidad singular;1;36023;;;;;;;FALSO;FALSO
+36023032699;Lagartos;36;;Diseminado;1;36023;;;;;;;FALSO;FALSO
+37301000199;Sardón de los Frailes;37;;Diseminado;5;37301;;;;;;;FALSO;FALSO
+37377000299;Yecla de Yeltes;37;;Diseminado;0;37377;;;;;;;FALSO;FALSO
+38048000999;Isora;38;;Diseminado;1;38048;;;;;;;FALSO;FALSO
+39022000302;Penduso-Trescoba;39;;Otras entidades;0;39022;;;;;;;FALSO;FALSO
+39063000499;Celis;39;;Diseminado;0;39063;;;;;;;FALSO;FALSO
+39063001599;Rozadío;39;;Diseminado;0;39063;;;;;;;FALSO;FALSO
+39063001699;San Sebastián de Garabandal;39;;Diseminado;1;39063;;;;;;;FALSO;FALSO
+40063000499;Chatún;40;;Diseminado;0;40063;;;;;;;FALSO;FALSO
+40083000200;Los Valles de Fuentidueña ;40;;Entidad singular;4;40083;;;;;;;FALSO;FALSO
+40083000201;Los Valles de Fuentidueña ;40;;Otras entidades;4;40083;;;;;;;FALSO;FALSO
+43056000299;La Fatarella ;43;;Diseminado;5;43056;;;;;;;FALSO;FALSO
+43098000399;Nulles;43;;Diseminado;3;43098;;;;;;;FALSO;FALSO
+43115000300;La Torre ;43;;Entidad singular;0;43115;;;;;;;FALSO;FALSO
+43115000301;La Torre ;43;;Otras entidades;0;43115;;;;;;;FALSO;FALSO
+44175000199;Orrios;44;;Diseminado;0;44175;;;;;;;FALSO;FALSO
+46222000199;Sant Joanet;45;;Diseminado;1;46222;;;;;;;FALSO;FALSO
+47052000104;Camping Club El Paramillo;47;;Otras entidades;14;47052;;;;;;;FALSO;FALSO
+49124000199;Moral de Sayago;49;;Diseminado;1;49124;;;;;;;FALSO;FALSO
