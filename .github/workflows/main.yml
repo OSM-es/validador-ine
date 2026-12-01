@@ -1,29 +1,42 @@
 name: Check INE references in OSM
+
 on:
   schedule:
-    - cron: '0 6 * * *'
-  # Allows you to run this workflow manually from the Actions tab
+    - cron: "0 6 * * *"
   workflow_dispatch:
+
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: true
+
 permissions:
+  contents: read
   pages: write
   id-token: write
-  contents: write
+
 jobs:
   update_refs:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
-        with:
-          ref: ${{ github.head_ref }}
+
       - uses: actions/setup-node@v7
-      - run: npm ci
-      - run: bash update_data.sh
-      - uses: stefanzweifel/git-auto-commit-action@v7
-        id: auto-commit-action
         with:
-          commit_message: Update data
+          cache: "npm"
+
+      - run: npm ci
+
+      - run: bash update_data.sh
+
       - uses: actions/configure-pages@v6
+
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: '.'
-      - uses: actions/deploy-pages@v5
+          path: "."
+
+      - id: deployment
+        uses: actions/deploy-pages@v5
