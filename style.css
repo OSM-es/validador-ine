@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+#map {
+  width: 100vw;
+  height: 100vh;
+}
+
+.leaflet-popup-content table td:first-child {
+  font-weight: 600;
+}
+
+.leaflet-popup-content div {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.leaflet-remaining-items em {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.leaflet-github {
+  display: grid;
+  place-items: center;
+  padding: 4px;
+  box-sizing: border-box;
+}
