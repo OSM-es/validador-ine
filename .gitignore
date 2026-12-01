@@ -3,3 +3,8 @@ node_modules/
 
 # OSM data
 ES.csv
+
+# Results
+ES.duplicates.geojson
+ES.geojson
+ES.leftover.geojson
